@@ -19,7 +19,7 @@
     "postinstall": "wxt prepare"
   },
   "dependencies": {
-    "preact": "11.2.0"
+    "preact": "11.3.0"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
